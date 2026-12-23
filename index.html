@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafael | Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Navbar + Maskot Putih -->
+  <header class="floating-nav-wrap">
+    <nav class="nav-pill" aria-label="Navigasi utama">
+      <div class="nav-indicator" id="nav-indicator" aria-hidden="true"></div>
+      <div class="nav-mascot" id="nav-mascot" aria-hidden="true">
+        <div class="mascot-head">
+          <span class="eye"></span>
+          <span class="eye"></span>
+        </div>
+        <div class="mascot-diamond"></div>
+      </div>
+
+      <button class="nav-link active" data-target="home">Home</button>
+      <button class="nav-link" data-target="about">About</button>
+      <button class="nav-link" data-target="portfolio">Portfolio</button>
+      <button class="nav-link" data-target="contact">Contact</button>
+    </nav>
+  </header>
+
+  <!-- Tombol Navigasi Naik-Turun di Sisi Kanan -->
+  <aside class="section-controls" aria-label="Lompat antar bagian">
+    <button id="btn-prev" title="Bagian sebelumnya" aria-label="Naik">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <button id="btn-next" title="Bagian berikutnya" aria-label="Turun">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </button>
+  </aside>
+
+  <!-- 1. HERO / HOME -->
+  <section id="home" class="hero-track">
+    <div class="hero-sticky">
+      <div class="hero-bg" id="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title" id="hero-title">
+          WELCOME TO MY<br />PORTOFOLIO
+        </h1>
+        <p class="hero-hint" id="hero-hint">Scroll ke bawah untuk mulai ↓</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Konten Utama dengan Latar Kontur Topografi -->
+  <main class="topo-surface">
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section about-section">
+      <h2 class="section-heading reveal reveal-top">About Me</h2>
+
+      <div class="about-grid">
+        <!-- Kiri: Greeting + View CV -->
+        <div class="about-left reveal reveal-left">
+          <p class="greeting-hi">Hi, I'm</p>
+          <!-- Ganti nama lengkapmu di sini -->
+          <h3 class="greeting-name">Rafael</h3>
+          <p class="greeting-role">Business Analyst · QA Tester · Public Relations</p>
+          <div class="cta-row">
+            <button class="btn-primary" id="btn-open-cv">View CV</button>
+          </div>
+        </div>
+
+        <!-- Tengah: Foto Cutout + Efek Senter -->
+        <div class="about-center reveal reveal-bottom">
+          <div class="photo-spotlight" id="photo-spotlight" tabindex="0" aria-label="Arahkan kursor untuk menyorot foto kedua Rafael">
+            <img src="assets/foto-1.png" alt="Foto utama Rafael" class="photo-layer photo-base" id="foto-1" />
+            <img src="assets/foto-2.png" alt="Foto kedua Rafael" class="photo-layer photo-reveal" id="foto-2" />
+            <div class="spotlight-ring" id="spotlight-ring" aria-hidden="true"></div>
+            <span class="spotlight-tip">Arahkan kursor ke foto ✨</span>
+          </div>
+        </div>
+
+        <!-- Kanan: Info Singkat + View Project -->
+        <div class="about-right reveal reveal-right">
+          <p class="about-bio">
+            Saya berfokus menjembatani kebutuhan sistem, pengujian kualitas website,
+            dan komunikasi organisasi. Terbiasa menggali informasi langsung di lapangan,
+            mengolah data menjadi alur sistem yang rapi, serta memimpin koordinasi tim
+            agar proyek dan kegiatan berjalan lancar.
+          </p>
+          <div class="cta-row">
+            <button class="btn-outline" data-scroll-to="portfolio">View Project</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION & EXPERIENCE -->
+    <section id="experience" class="section timeline-section">
+      <div class="timeline-grid">
+        <!-- Kolom Education -->
+        <div class="timeline-col reveal reveal-left">
+          <h2 class="col-title">Education</h2>
+          <div class="timeline-scroll" id="edu-list">
+            <!-- Edit daftar pendidikan langsung di js/script.js -->
+          </div>
+        </div>
+
+        <!-- Kolom Experience -->
+        <div class="timeline-col reveal reveal-right">
+          <h2 class="col-title">Experience</h2>
+          <div class="timeline-scroll" id="exp-list">
+            <!-- Edit daftar pengalaman langsung di js/script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FOLDER ARSIP (GLASSMORPHISM) -->
+    <section id="folders" class="section folders-section">
+      <div class="folders-grid reveal reveal-bottom">
+        <button class="folder-card" data-folder="projects">
+          <div class="folder-tab"></div>
+          <div class="folder-back">
+            <div class="peek-doc doc-1"></div>
+            <div class="peek-doc doc-2"></div>
+            <div class="peek-doc doc-3"></div>
+          </div>
+          <div class="folder-front">
+            <div class="folder-meta">
+              <span class="folder-count" id="count-projects">4</span>
+              <span class="folder-label">Projects</span>
+            </div>
+            <span class="folder-dots">•••</span>
+          </div>
+        </button>
+
+        <button class="folder-card" data-folder="certificates">
+          <div class="folder-tab"></div>
+          <div class="folder-back">
+            <div class="peek-doc doc-a"></div>
+            <div class="peek-doc doc-b"></div>
+          </div>
+          <div class="folder-front">
+            <div class="folder-meta">
+              <span class="folder-count" id="count-certificates">0</span>
+              <span class="folder-label">Certificates</span>
+            </div>
+            <span class="folder-dots">•••</span>
+          </div>
+        </button>
+
+        <button class="folder-card" data-folder="awards">
+          <div class="folder-tab"></div>
+          <div class="folder-back">
+            <div class="peek-doc doc-x"></div>
+            <div class="peek-doc doc-y"></div>
+          </div>
+          <div class="folder-front">
+            <div class="folder-meta">
+              <span class="folder-count" id="count-awards">0</span>
+              <span class="folder-label">Awards</span>
+            </div>
+            <span class="folder-dots">•••</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- 5. TRANSISI RAKSASA PORTOFOLIO -->
+    <section id="portfolio-gate" class="portfolio-gate">
+      <div class="gate-word" id="gate-word">PORTOFOLIO</div>
+    </section>
+
+    <!-- 6. HALAMAN PORTFOLIO (4 PROYEK) -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="portfolio-header reveal reveal-top">
+        <h2>Selected Projects</h2>
+        <p>Kumpulan proyek akademik dan organisasi yang pernah saya kerjakan.</p>
+        <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="tech">Analisis &amp; QA</button>
+          <button class="filter-btn" data-filter="org">Organisasi &amp; HUMAS</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Di-render otomatis dari js/script.js -->
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="contact-card reveal reveal-bottom">
+        <h2>Let's Connect</h2>
+        <p>Tertarik berdiskusi atau berkolaborasi? Hubungi saya lewat salah satu kanal di bawah.</p>
+        <div class="contact-links">
+          <!-- Ganti email, LinkedIn, dan nomor WA kamu di sini -->
+          <a href="mailto:emailkamu@example.com" class="btn-primary">Email Saya</a>
+          <a href="https://linkedin.com/in/username-kamu" target="_blank" rel="noopener noreferrer" class="btn-outline">LinkedIn</a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="btn-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Rafael. Dibuat dengan HTML, CSS, &amp; JavaScript.</p>
+    </footer>
+  </main>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+      <button class="modal-close" data-close-modal aria-label="Tutup">&times;</button>
+      <span class="modal-badge" id="pm-badge"></span>
+      <h3 id="pm-title"></h3>
+      <p class="modal-sub" id="pm-sub"></p>
+      <div class="modal-visual" id="pm-visual"></div>
+      <p class="modal-desc" id="pm-desc"></p>
+      <h4>Peran &amp; Tugas Utama</h4>
+      <ul class="modal-list" id="pm-tasks"></ul>
+    </div>
+  </div>
+
+  <!-- Modal Pratinjau CV -->
+  <div class="modal-backdrop" id="cv-modal" hidden>
+    <div class="modal-box modal-cv" role="dialog" aria-modal="true" aria-label="Pratinjau CV Rafael">
+      <button class="modal-close" data-close-modal aria-label="Tutup">&times;</button>
+      <div class="cv-head">
+        <h3>Curriculum Vitae — Rafael</h3>
+        <a href="assets/cv-rafael.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary btn-sm">Buka / Unduh PDF</a>
+      </div>
+      <iframe src="assets/cv-rafael.pdf" title="CV Rafael" class="cv-frame"></iframe>
+      <p class="cv-note">
+        Simpan file CV kamu dengan nama <code>cv-rafael.pdf</code> di dalam folder <code>assets/</code> agar langsung tampil di sini.
+      </p>
+    </div>
+  </div>
+
+  <!-- Modal Placeholder Folder -->
+  <div class="modal-backdrop" id="folder-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="fm-title">
+      <button class="modal-close" data-close-modal aria-label="Tutup">&times;</button>
+      <h3 id="fm-title">Folder</h3>
+      <p class="modal-desc" id="fm-desc"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
