@@ -3,18 +3,18 @@
    ========================================================= */
 const EDUCATION = [
   {
-    org: "Nama Perguruan Tinggi (Edit di script.js)",
-    role: "Program Studi / Jurusan",
+    org: "Universitas Pendidikan Indonesia Kampus di Purwakarta",
+    role: "Pendidikan Sistem & Teknologi Informasi (PSTI)",
     sub: "Mahasiswa Aktif",
     tag: "Undergraduate",
-    year: "2023 – Sekarang",
+    year: "2025 – Sekarang",
   },
   {
-    org: "Nama SMA / SMK (Edit di script.js)",
-    role: "Jurusan / Peminatan",
-    sub: "Sekolah Menengah",
+    org: "SMAN BABAKANCIKAO",
+    role: "IPS",
+    sub: "Sekolah Menengah Atas Negeri",
     tag: "Alumni",
-    year: "2020 – 2023",
+    year: "2021 – 2024",
   },
 ];
 
@@ -106,7 +106,7 @@ const PROJECTS = [
     </svg>`,
   },
   {
-    id: "mikasi",
+    id: "Mikasi ",
     category: "org",
     badge: "HIMA PSTI – Departemen MIKAT",
     title: "MIKASI ESTIFEST 2026",
@@ -142,7 +142,7 @@ const PROJECTS = [
     title: "Perangkat Pemilu 2026",
     role: "Kepala HUMAS",
     summary:
-      "Mengorganisir tupoksi divisi HUMAS untuk komunikasi internal kepada Wakil Direktur, dosen semua prodi, dan mahasiswa.",
+      "Mengorganisir tupoksi divisi HUMAS untuk komunikasi internal kepada Wakil Direktur, KAPRODI, dan Mahasiswa.",
     tasks: [
       "Memimpin dan memastikan seluruh tupoksi divisi HUMAS berjalan lancar.",
       "Menjalin komunikasi resmi kepada Wakil Direktur dan dosen di semua program studi.",
